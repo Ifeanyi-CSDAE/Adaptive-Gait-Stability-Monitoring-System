@@ -49,14 +49,9 @@ The system was validated using two distinct clinical datasets extracted from the
 
 The Scope plot confirms the system's ability to discriminate: showing a clear output of '1' (Red/Unstable) during the trial, contrasting with the output of '0' (Green/Safe) during the stability trial.
 
-### Validation Visual: Alert Status Discrimination (Unstable Case)
-![Unstable Alert Status Scope Plot](https://raw.githubusercontent.com/Ifeanyi-CSDAE/Adaptive-Gait-Stability-Monitoring-System/main/MATLAB_Simulink%20project_Sub_04_rec_10_Alert_Status.png)
-
----
-
-### Validation Visual: Alert Status Discrimination (Stable Case)
 ![Stable Alert Status Scope Plot](https://raw.githubusercontent.com/Ifeanyi-CSDAE/Adaptive-Gait-Stability-Monitoring-System/main/MATLAB_Simulink%20project_Sub_23_rec_8_Alert_Status.png)
 
+![Unstable Alert Status Scope Plot](https://raw.githubusercontent.com/Ifeanyi-CSDAE/Adaptive-Gait-Stability-Monitoring-System/main/MATLAB_Simulink%20project_Sub_04_rec_10_Alert_Status.png)
 
 ## 💻 4. Deployment Artifacts (Code Generation)
 
