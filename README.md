@@ -71,7 +71,7 @@ The entire Simulink model was optimized for deployment using the **Embedded Code
 | File/Folder | Description |
 | :--- | :--- |
 | `GaitMonitor_Model.slx` | The final Simulink model file. |
-| `IMU_Input_Data_Code` | MATLAB script for loading and syncing data. |
+| `IMU_Input_Data_Code.mlx` | MATLAB script for loading and syncing data. |
 | `rec_8.csv and rec_10.csv` | Validation data files (Stable and Unstable). |
 | `GaitMonitor_Model.cpp` | Generated C++ source file (The algorithm). |
 | `GaitMonitor_Model.h` | Generated C++ header file (Function prototypes). |
