@@ -48,8 +48,8 @@ The system was validated using two distinct clinical datasets extracted from the
 ### Validation Visual: Alert Status Discrimination
 
 The Scope plot confirms the system's ability to discriminate: showing a clear output of '1' (Red/Unstable) during the trial, contrasting with the output of '0' (Green/Safe) during the stability trial.
-[Alert Status Scope Plot of rec_8](https://github.com/Ifeanyi-CSDAE/Adaptive-Gait-Stability-Monitoring-System/blob/main/MATLAB_Simulink%20project_Sub_23_rec_8_Alert_Status.png)
-[Alert Status Scope Plot of rec_10](https://github.com/Ifeanyi-CSDAE/Adaptive-Gait-Stability-Monitoring-System/blob/main/MATLAB_Simulink%20project_Sub_04_rec_10_Alert_Status.png)
+![Alert Status Scope Plot of rec_8](https://github.com/Ifeanyi-CSDAE/Adaptive-Gait-Stability-Monitoring-System/blob/main/MATLAB_Simulink%20project_Sub_23_rec_8_Alert_Status.png)
+![Alert Status Scope Plot of rec_10](https://raw.githubusercontent.com/Ifeanyi-CSDAE/Adaptive-Gait-Stability-Monitoring-System/main/MATLAB_Simulink%20project_Sub_04_rec_10_Alert_Status.png)
 ## 💻 4. Deployment Artifacts (Code Generation)
 
 The entire Simulink model was optimized for deployment using the **Embedded Coder (Target: Embedded Real Time - ERT)**.
