@@ -40,7 +40,7 @@ The core decision is implemented as a simple, highly reliable binary check, desi
 * **Safe (Green / 0):** All other conditions result in a Green (Safe) status.
 ## ✅ 3. Validation and Results
 
-The system was validated using two distinct clinical datasets extracted from the 23 participant cohort: a **stable subject (e.g., Sub_23, rec_10)** and an **unstable subject (e.g., Sub_04, rec_10)**.
+The system was validated using two distinct clinical datasets extracted from the 23 participant cohort: a **stable subject (e.g., Sub_23, rec_8)** and an **unstable subject (e.g., Sub_04, rec_10)**.
 
 * **Stable Subject:** Resulted in a constant **Green (0)** alert status, confirming gait remained below the instability threshold.
 * **Unstable Subject:** Resulted in a sustained **Red (1)** alert status, confirming correct detection of a pathological, unstable gait pattern.
@@ -48,7 +48,8 @@ The system was validated using two distinct clinical datasets extracted from the
 ### Validation Visual: Alert Status Discrimination
 
 The Scope plot confirms the system's ability to discriminate: showing a clear output of '1' (Red/Unstable) during the trial, contrasting with the output of '0' (Green/Safe) during the stability trial.
-*[Placeholder for Screenshot - Upload the image file and update this line with the GitHub image link later]*
+[Alert Status Scope Plot of rec_8](https://github.com/Ifeanyi-CSDAE/Adaptive-Gait-Stability-Monitoring-System/blob/main/MATLAB_Simulink%20project_Sub_23_rec_8_Alert_Status.png)
+[Alert Status Scope Plot of rec_10](https://github.com/Ifeanyi-CSDAE/Adaptive-Gait-Stability-Monitoring-System/blob/main/MATLAB_Simulink%20project_Sub_04_rec_10_Alert_Status.png)
 ## 💻 4. Deployment Artifacts (Code Generation)
 
 The entire Simulink model was optimized for deployment using the **Embedded Coder (Target: Embedded Real Time - ERT)**.
@@ -64,6 +65,6 @@ The entire Simulink model was optimized for deployment using the **Embedded Code
 | :--- | :--- |
 | `GaitMonitor_Model.slx` | The final Simulink model file. |
 | `IMU_Input_Data_Code` | MATLAB script for loading and syncing data. |
-| `Sub_23.csv and Sub_04.csv` | Validation data files (Stable and Unstable). |
+| `rec_8.csv and rec_10.csv` | Validation data files (Stable and Unstable). |
 | `GaitMonitor_Model.cpp` | Generated C++ source file (The algorithm). |
 | `GaitMonitor_Model.h` | Generated C++ header file (Function prototypes). |
