@@ -4,7 +4,7 @@
 
 ## 📌 1. Project Overview
 
-This project implements and validates a **real time decision making algorithm** for detecting lateral gait instability in human motion data. Designed in Simulink for **embedded deployment**, the system functions as a critical, low latency monitoring component ready to be integrated into wearable medical devices (e.g., smart insoles, clinical IMUs).
+This project implements and validates a **real time decision making algorithm** for detecting lateral gait instability in human motion data. Designed in Simulink for **embedded deployment**, the system functions as a critical, low latency monitoring component ready to be integrated into wearable medical devices (e.g., smart insoles, clinical IMUs, rollators).
 
 The system classifies gait as either **STABLE (Green)** or **UNSTABLE (Red)** based on a critical biomechanical threshold applied only during the most relevant portion of the gait cycle.
 
@@ -17,7 +17,7 @@ The system was developed and validated using a diverse dataset featuring kinemat
 The system is engineered as a highly optimized **Open Loop Monitoring System** that provides the decision logic for a future closed loop system.
 
 * **Classification:** Open Loop Monitoring System (Signal Processing & Decision Logic)
-* **Target Performance:** Low latency Fs 100 Hz (Fixed step size Ts = 0.01 seconds)
+* **Target Performance:** Low latency, sampling frequency Fs = 100 Hz (Fixed Sampling Time Ts = 0.01 seconds)
 * **Key Inputs:**
     1.  Foot Vertical Position (footRight_z)
     2.  Pelvis Lateral Velocity (pelvis_vel_y)
@@ -37,10 +37,10 @@ The core decision is implemented as a simple, highly reliable binary check, desi
     1.  The measured **Pelvis Lateral Velocity** exceeds a predefined safety **Threshold**.
     2.  The **Adaptive Stance Phase** is currently **Active**.
 
-* **Safe (Green / 0):** All other conditions result in a Green (Safe) status.
+* **Alert (Green / 0):** All other conditions result in a Green (Safe) status.
 ## ✅ 3. Validation and Results
 
-The system was validated using two distinct clinical datasets extracted from the 23 participant cohort: a **stable subject (e.g., Sub_23, rec_8)** and an **unstable subject (e.g., Sub_04, rec_10)**.
+The system was validated using two distinct clinical datasets extracted from the 23 participant cohort: a **stable subject (Sub_23, rec_8)** and an **unstable subject (Sub_04, rec_10)**.
 
 * **Stable Subject:** Resulted in a constant **Green (0)** alert status, confirming gait remained below the instability threshold.
 * **Unstable Subject:** Resulted in a sustained **Red (1)** alert status, confirming correct detection of a pathological, unstable gait pattern.
