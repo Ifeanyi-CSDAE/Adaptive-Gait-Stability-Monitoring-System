@@ -1,6 +1,6 @@
 # Adaptive Gait Stability Monitoring System (Embedded Control Logic)
 
-**Project Status:** Completed & Deployed (C++ Code Generated)
+**Project Status:** Completed (C++ Code Generated)
 
 ## 📌 1. Project Overview
 
